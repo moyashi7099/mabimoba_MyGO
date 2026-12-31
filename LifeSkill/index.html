@@ -3,21 +3,588 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>生活力ガイド</title>
+  <title>自給自足ガチ生活のコツ</title>
   <link rel="stylesheet" href="./index.css">
+  <script src="./js/index.js" defer></script>
 </head>
 <body>
   <main>
-    <h1>生活力ガイド</h1>
-    <a class="banner" href="./styleCheck.html">あなたに合った生活力の上げ方を探す <span aria-hidden="true">→</span></a>
-    <section class="panel">
-      <h2>生活力を伸ばすには</h2>
-      <ul>
-        <li><strong>採集</strong>　よく通る場所で、製作に使う素材を集める。</li>
-        <li><strong>釣り</strong>　空いた時間に立ち寄れる釣り場を見つける。</li>
-        <li><strong>製作</strong>　手持ちの素材で作れるレシピから試す。</li>
-      </ul>
-    </section>
+    <header class="intro">
+      <h1>自給自足ガチ生活のコツ</h1>
+      <p class="byline">執筆：ティルコネイル MyGO</p>
+      <p class="lead">取引所を使わずに生活力を上げてきた経験をもとに書きました。</p>
+      <aside class="tip-note">
+        バンホール実装前後の体験をもとにしています。<br>
+        サービス開始から間もない時期の攻略です。<br>
+        アップデートで状況が変わっていることがあります。
+      </aside>
+      <p>攻略というより体験談です。<br>
+        振り返ると「最初からこうしておけばよかった」と思うことがいろいろあります。<br>
+        採集した素材を加工や製作にどう回していくかも含めて書き残しておきます。<br>
+        これから生活力を上げる方の参考になればうれしいです。</p>
+      <p>さすがに時間がかかりすぎるので自分でまた最初からやることはないと思いますけど…</p>
+    </header>
+    <a class="banner" href="./styleCheck.html" hidden>
+      <span>
+        生活タイプ診断
+        <small>診断ページへ移動します</small>
+      </span>
+      <span aria-hidden="true">→</span>
+    </a>
+    <nav class="contents" id="contents" aria-labelledby="contents-heading" tabindex="-1">
+      <h2 id="contents-heading">目次</h2>
+      <div class="contents-groups">
+        <div class="contents-group">
+          <h3>下準備 <small>コツ 0〜7</small></h3>
+          <ul>
+            <li><a href="#tip-0">コツ 0. ライフメンバーシップ</a></li>
+            <li><a href="#tip-1">コツ 1. サブキャラを作ろう</a></li>
+            <li><a href="#tip-2">コツ 2. サブキャラに役割を与えよう</a></li>
+            <li><a href="#tip-3">コツ 3. 加工・製作施設のレベルを上げよう</a></li>
+            <li><a href="#tip-4">コツ 4. 物々交換でお得しよう</a></li>
+            <li><a href="#tip-5">コツ 5. 食材を買おう（料理カンストまで）</a></li>
+            <li><a href="#tip-6">コツ 6. 生皮を集めよう：地獄のオオカミの森</a></li>
+            <li><a href="#tip-7">コツ 7. 任務スクロールを買おう</a></li>
+          </ul>
+        </div>
+        <div class="contents-group">
+          <h3>生活力を伸ばす：初級編 <small>コツ 8〜11</small></h3>
+          <ul>
+            <li><a href="#tip-8">コツ 8. 生活スキルの分類</a></li>
+            <li><a href="#tip-9">コツ 9. 製作系レベル17までの上げ方</a></li>
+            <li><a href="#tip-10">コツ 10. 待って、最下位素材はどこで取る？</a></li>
+            <li><a href="#tip-11">コツ 11. 採集だけでだるい。放置採集って何？</a></li>
+          </ul>
+        </div>
+        <div class="contents-group">
+          <h3>生活力を伸ばす：中級編 <small>コツ 12〜</small></h3>
+          <ul>
+            <li><a href="#tip-12">コツ 12. 製作系Lv.23までに並行して上げる採集スキル</a></li>
+            <li><a href="#tip-13">コツ 13. 日常採集 / 鍬さばき</a></li>
+            <li><a href="#tip-14">コツ 14. 収穫</a></li>
+            <li><a href="#tip-15">コツ 15. 昆虫採集</a></li>
+            <li><a href="#tip-16">コツ 16. 薬草採集・ポーション調合</a></li>
+            <li><a href="#tip-17">コツ 17. 釣り</a></li>
+            <li><a href="#tip-18">コツ 18. 料理：集めた任務スクロール・魚</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <details class="guide-part" name="guide-parts">
+      <summary>下準備 <small>コツ 0〜7</small></summary>
+      <section class="tip" id="tip-0">
+        <h2>コツ 0. ライフメンバーシップ</h2>
+        <p><strong>30日で490円</strong></p>
+        <aside class="tip-callout">
+          <p><strong>なにっ！？ この課金ができないと！？</strong></p>
+          <p>正直これなしで遊ぶなら戦闘・楽器演奏・SS撮影あたりを強くおすすめします。<br>
+            これなしで自給自足は地獄です。</p>
+        </aside>
+        <p>自給自足でやるならまずこれに課金するのがおすすめです。<br>
+          採集量が倍になるだけでも素材集めがかなり楽になります。</p>
+        <ul>
+          <li>毎週メンバーシップ専用アルバイト追加</li>
+          <li>採集物の獲得量2倍</li>
+          <li>生活経験値の獲得量5％アップ</li>
+          <li>加工時間50％短縮</li>
+        </ul>
+        <p>効果はサーバー単位です。<br>
+          一度買えば同じサーバーの別キャラにも効果が適用されます。</p>
+        <figure>
+          <img src="./images/life-membership.png" width="1252" height="882" loading="lazy" alt="ライフメンバーシップの価格と特典が表示されたゲーム内の購入画面">
+        </figure>
+      </section>
+      <section class="tip" id="tip-1">
+        <h2>コツ 1. サブキャラを作ろう</h2>
+        <aside class="tip-note">
+          <strong>先にメインキャラのシナリオを終わらせよう</strong><br>
+          メインキャラでメインクエストをすべて終え、繰り返しクエストが出てから始めましょう。<br>
+          まだメインクエストが残っているならチュートリアルの途中だと思ってください。<br>
+          焦らずメインキャラに集中しましょう。
+        </aside>
+        <p>サブキャラの主な出番はこの4つです。</p>
+        <ul>
+          <li>アルバイト</li>
+          <li>物々交換</li>
+          <li>皮集め</li>
+          <li>食材集め</li>
+        </ul>
+        <aside class="tip-note">
+          <strong>物々交換・皮集め・食材集め</strong><br>
+          この3つはあとで説明するので今はスルーしてください。
+        </aside>
+        <p>サブキャラを育てるならまず曜日クエが開くレベルを押さえておきましょう。<br>
+          シルバーコイン（以下、シルコ）を一度に2倍使えるようになる条件も確認しておきます。</p>
+        <ol>
+          <li><strong>Lv.32</strong>で曜日クエ解放（水・土を除く）</li>
+          <li><strong>Lv.45</strong>で水・土の曜日クエも解放</li>
+          <li><strong>Lv.54</strong>で「女神降臨」をクリアするとシルコを一度に2倍使えます。<br>
+            そのぶん周回にかかる時間を短縮できます。</li>
+        </ol>
+        <p><strong class="tip-emphasis">アルバイトで取り逃した分の生活力は後で頑張っても上げられません。</strong><br>
+          メンバーシップの次はサブキャラを育てましょう。</p>
+      </section>
+      <section class="tip" id="tip-2">
+        <h2>コツ 2. サブキャラに役割を与えよう</h2>
+        <p>サブキャラを作ったら誰に何を任せるか決めておくと楽です。</p>
+        <ul>
+          <li>加工担当</li>
+          <li>料理素材の保管担当</li>
+          <li>採集担当</li>
+        </ul>
+        <figure>
+          <img src="./images/character-selection-shortcut.png" width="614" height="379" loading="lazy" alt="キャラクター選択画面に移動する項目にSpaceキーが表示されている画面">
+        </figure>
+        <p>キャラ選択に戻るショートカットまで用意されています。<br>
+          加工品を担当キャラで受け取ってすぐ元の作業に戻れるようにするためかもしれません。</p>
+        <p>メインキャラで全部やろうとしたのはかなり後悔しています。<br>
+          クエストで戦闘が必要になるたびに工房を離れないといけません。<br>
+          採集場所と工房を行き来するたびに時間も精霊の翼も無駄になります。</p>
+        <h3><span aria-hidden="true">#</span> 採集道具のクラスボーナス</h3>
+        <p>採集道具によってはクラスに応じたボーナスがあります。<br>
+          クラス以外の条件で付くボーナスもありますが、<br>
+          どのクラスでボーナスが付くかは道具の種類ごとに決まっています。</p>
+        <aside class="tip-note">
+          <strong>生活力ランキングを狙うなら</strong><br>
+          採集はメインキャラに任せて良い道具を全部持たせましょう。<br>
+          採集に少し時間がかかってもボーナス値の高い道具をそろえれば生活力は上がります。
+        </aside>
+        <p>ランキングを狙わないならクラスごとに採集担当を分けるのもおすすめです。<br>
+          自給自足では伐採・採掘・羊毛刈りをよく使います。<br>
+          採集担当のクラスを決めるときに参考にしてください。</p>
+        <div class="tool-gallery">
+          <figure>
+            <figcaption><strong>伐採</strong>：弓使い系</figcaption>
+            <img src="./images/tool-logging.png" width="538" height="351" loading="lazy" alt="改良された伐採斧の道具効果">
+          </figure>
+          <figure>
+            <figcaption><strong>採掘</strong>：戦士系</figcaption>
+            <img src="./images/tool-mining.png" width="482" height="342" loading="lazy" alt="改良されたツルハシの道具効果">
+          </figure>
+          <figure>
+            <figcaption><strong>羊毛刈り</strong>：ヒーラー系</figcaption>
+            <img src="./images/tool-shearing.png" width="487" height="333" loading="lazy" alt="改良された羊毛バサミの道具効果">
+          </figure>
+        </div>
+        <h3><span aria-hidden="true">#</span> その他の採集道具</h3>
+        <div class="tool-gallery">
+          <figure>
+            <figcaption><strong>薬草採集</strong>：魔法使い系</figcaption>
+            <img src="./images/tool-herbalism.png" width="490" height="341" loading="lazy" alt="改良された薬草用の鍬の道具効果">
+          </figure>
+          <figure>
+            <figcaption><strong>収穫</strong>：ヒーラー系</figcaption>
+            <img src="./images/tool-harvesting.png" width="517" height="347" loading="lazy" alt="改良された鎌の道具効果">
+          </figure>
+          <figure>
+            <figcaption><strong>鍬さばき</strong>：吟遊詩人系</figcaption>
+            <img src="./images/tool-hoeing.png" width="499" height="338" loading="lazy" alt="改良された鍬の道具効果">
+          </figure>
+        </div>
+      </section>
+      <section class="tip" id="tip-3">
+        <h2>コツ 3. 加工・製作施設のレベルを上げよう</h2>
+        <h3><span aria-hidden="true">#</span> 加工施設</h3>
+        <ul>
+          <li>上位の素材を加工できる（メリット：中）</li>
+          <li>上位素材の加工時間が短くなる（メリット：大）</li>
+          <li>加工を予約できる枠が増える</li>
+        </ul>
+        <figure>
+          <img src="./images/processing-facilities.png" width="1919" height="1079" loading="lazy" alt="各加工施設がLv.3になっている加工メニュー">
+          <figcaption>加工メニューで各施設のレベルを確認できます。</figcaption>
+        </figure>
+        <p>合金インゴットの加工は通常4時間かかります。<br>
+          メンバーシップの50％短縮だけなら2時間。<br>
+          金属加工施設を上げるとメンバーシップ適用中はLv.3で<strong>1時間40分</strong>。<br>
+          Lv.4では<strong>1時間20分</strong>まで短くなりました。</p>
+        <figure>
+          <img src="./images/alloy-ingot-four-hours.png" width="806" height="728" loading="lazy" alt="合金インゴットの加工時間が4時間と表示された画面">
+          <figcaption>合金インゴットの通常の加工時間は4時間</figcaption>
+        </figure>
+        <figure>
+          <img src="./images/alloy-ingot.png" width="692" height="336" loading="lazy" alt="合金インゴットの加工時間が1時間40分と表示された画面">
+          <figcaption>金属加工施設Lv.3＋メンバーシップで1時間40分</figcaption>
+        </figure>
+        <figure>
+          <img src="./images/alloy-ingot-lv4.png" width="658" height="271" loading="lazy" alt="合金インゴットの加工時間が1時間20分と表示された画面">
+          <figcaption>金属加工施設Lv.4＋メンバーシップで1時間20分</figcaption>
+        </figure>
+        <p>加工枠は進行中の1件も含めてLv.3では<strong>4枠</strong>。<br>
+          Lv.4に上げると<strong>5枠</strong>になります。</p>
+        <figure>
+          <img src="./images/processing-queue-lv4.png" width="517" height="245" loading="lazy" alt="進行中の加工1件と待機中の加工4件が並ぶ画面">
+          <figcaption>Lv.4の加工枠は進行中1件と待機中4件</figcaption>
+        </figure>
+        <h3><span aria-hidden="true">#</span> 製作施設</h3>
+        <ul>
+          <li>作れるアイテムの種類が増える（メリット：大）</li>
+        </ul>
+        <figure>
+          <img src="./images/crafting-stations.png" width="1909" height="1079" loading="lazy" alt="武器や道具などのカテゴリと製作台のレベルが並ぶ製作メニュー">
+          <figcaption>製作メニューではカテゴリごとに対応する製作台を確認できます。<br>
+            生活道具は多目的製作台で作ります。</figcaption>
+        </figure>
+        <h3><span aria-hidden="true">#</span> 上げる順番の目安</h3>
+        <p>採集道具を自作するなら<strong>金属加工施設 → 木材加工施設 → 多目的製作台</strong>の順でまずLv.2を目指しましょう。<br>
+          先に金属と木材の加工を解放してレア生活道具の素材をそろえます。<br>
+          ほかの施設は作りたいものができたときに上げれば十分です。</p>
+        <aside class="tip-note">
+          <strong>良い採集道具を使うメリット</strong><br>
+          性能の高い道具ならレアな採集物を入手しやすくなったり採集量が増えたりします。
+        </aside>
+      </section>
+      <section class="tip" id="tip-4">
+        <h2>コツ 4. 物々交換でお得しよう</h2>
+        <aside class="tip-note">
+          <strong>最優先の物々交換はこの3つ</strong>
+          <ul>
+            <li><strong>ファーガス（ティルコネイル）</strong><br>
+              スチールインゴット×2 → 合金インゴット×1</li>
+            <li><strong>アルヴィン（トゥガルドアイル）</strong><br>
+              野菜炒め×1 → 上級木材×4</li>
+            <li><strong>ジェイミー（ダンバートン）</strong><br>
+              リンゴスフレ×1 → 上級生地×4</li>
+          </ul>
+        </aside>
+        <p>アルヴィンとジェイミーに渡すのは料理です。<br>
+          野菜炒めとリンゴスフレは後で説明します。<br>
+          まだ作れないうちはファーガスの合金インゴットだけでも毎日交換しておきましょう。</p>
+        <p><strong>合金インゴットと上級生地はサブキャラ全員で毎日交換しましょう。</strong><br>
+          交換枠はキャラごとにあるのでサブキャラの分も集められます。</p>
+        <p>上級木材は野菜炒めを用意できた分だけで十分です。<br>
+          料理で大成功が続かない限り全員分の野菜炒めはまず用意できません。</p>
+        <h3><span aria-hidden="true">#</span> 製作が進んだら</h3>
+        <p>上位の製作では特殊インゴットも必要になります。</p>
+        <aside class="tip-note">
+          <strong>ネリス（ダンバートン）</strong><br>
+          合金インゴット×2 → 特殊インゴット×1
+        </aside>
+      </section>
+      <section class="tip" id="tip-5">
+        <h2>コツ 5. 食材を買おう（料理カンストまで）</h2>
+        <p>食材を買うときは物々交換で使う料理の分から確保しておくと楽です。</p>
+        <aside class="tip-note">
+          <strong>買う順番の目安</strong><br>
+          キャベツ・砂糖 → レモン → コショウ<br>
+          <strong>砂糖は料理がカンストしても再入荷のたびに買っておきましょう。</strong>
+        </aside>
+        <p>塩は余りがちですが安いので買っておきましょう。<br>
+          ニンニクなどはゴールドに余裕があるときに買い足しましょう。<br>
+          アスパラガスとエンドウ豆はサブキャラでも買っておくのがおすすめです。</p>
+        <aside class="tip-note">
+          <strong>町ごとの主な購入先</strong>
+          <ul>
+            <li><strong>ティルコネイル：ケイティンの食料品店</strong><br>
+              キャベツ・砂糖・塩</li>
+            <li><strong>ダンバートン：グリニスの食料品店</strong><br>
+              キャベツ・砂糖・塩・レモン・コショウ・ニンニク・アスパラガス・エンドウ豆</li>
+            <li><strong>コレン：コナーの雑貨店</strong><br>
+              コショウ・アスパラガス・エンドウ豆</li>
+          </ul>
+        </aside>
+        <figure>
+          <img src="./images/sugar-shop.png" width="732" height="761" loading="lazy" alt="食料品店で砂糖が一時売り切れになっている画面">
+        </figure>
+        <p>自給自足で料理のカンストを目指すと食材がどんどん増えます。<br>
+          サブキャラの倉庫を使っていてもデカで拡張しないとバッグがいっぱいになることがあります。</p>
+        <p>料理がカンストした後も砂糖だけは買い続けましょう。<br>
+          ほかの食材は何を作るかとバッグの空きを見ながら買いましょう。<br>
+          ここまで来たならもうベテランです。<br>
+          何を買うべきかは自分で判断できるはずです。</p>
+      </section>
+      <section class="tip" id="tip-6">
+        <h2>コツ 6. 生皮を集めよう：地獄のオオカミの森</h2>
+        <aside class="tip-note">
+          <strong>シルコが貯まったらオオカミの森へ。</strong><br>
+          6キャラ分のシルコを全部溶かして生皮を山ほど集めましょう。
+        </aside>
+        <p>氷の峡谷でも生皮がよく落ちるそうです。<br>
+          自分では試していませんがオオカミの森が混んでいるなら候補に入れてみてください。</p>
+        <h3><span aria-hidden="true">#</span> 生皮は取っておこう</h3>
+        <p>生皮は全部取っておきましょう。<br>
+          上級生皮はオオカミの森で拾った分を取っておけば十分です。<br>
+          雑貨店で買い足す必要はありません。<br>
+          周回すればまた手に入るので600個以上も貯める必要はないと思います。<br>
+          上級生皮+はそこまで貯め込まなくて大丈夫です。</p>
+        <h3><span aria-hidden="true">#</span> 雑貨店でも毎週買おう</h3>
+        <p>生皮は毎週キャラごとにダンバートンとティルコネイルの雑貨店で30個ずつ買えます。<br>
+          ついでに生地も買っておきましょう。</p>
+        <figure>
+          <img src="./images/rawhide-shop.png" width="737" height="655" loading="lazy" alt="雑貨店の生皮と生地の販売欄">
+        </figure>
+      </section>
+      <section class="tip" id="tip-7">
+        <h2>コツ 7. 任務スクロールを買おう</h2>
+        <p>任務掲示板では料理スクロールを優先しましょう。</p>
+        <aside class="tip-note">
+          <strong>ティルコネイルでは目玉焼きの任務を優先</strong><br>
+          目玉焼きの任務スクロールは全キャラで上限まで買っておきましょう。
+        </aside>
+        <p>コレンの「蒸した貝」のスクロールは上限の半分くらいで十分です。</p>
+        <p>ほかの任務スクロールは自給自足なら買わなくて大丈夫です。<br>
+          寝ている間に放置採集を回していれば採集スキルは自然にカンストします。</p>
+      </section>
+    </details>
+    <details class="guide-part" name="guide-parts">
+      <summary>生活力を伸ばす：初級編 <small>コツ 8〜11</small></summary>
+      <section class="tip" id="tip-8">
+        <aside class="tip-callout">
+          <p><strong>ここからは加工施設と製作台が最大レベルであることを前提に進めます。</strong></p>
+        </aside>
+        <h2>コツ 8. 生活スキルの分類</h2>
+        <p>生活スキルは上げ方で見ると大きく3つに分けられます。</p>
+        <figure>
+          <img src="./images/life-skills.png" width="1909" height="1079" loading="lazy" alt="日常採集からアルバイトまでの生活スキル一覧">
+        </figure>
+        <h3><span aria-hidden="true">#</span> 採集系</h3>
+        <ul>
+          <li>日常採集</li>
+          <li>伐採</li>
+          <li>採掘</li>
+          <li>薬草採集</li>
+          <li>羊毛刈り</li>
+          <li>収穫</li>
+          <li>鍬さばき</li>
+          <li>昆虫採集</li>
+          <li>釣り</li>
+        </ul>
+        <h3><span aria-hidden="true">#</span> 製作系</h3>
+        <ul>
+          <li>鍛冶</li>
+          <li>木工</li>
+          <li>マジッククラフト</li>
+          <li>重甲製作</li>
+          <li>軽甲製作</li>
+          <li>裁縫</li>
+          <li>ポーション調合</li>
+          <li>料理</li>
+          <li>ハンディクラフト</li>
+        </ul>
+        <h3><span aria-hidden="true">#</span> 特殊系</h3>
+        <ul>
+          <li>錬金術</li>
+          <li>アルバイト</li>
+        </ul>
+        <p>集中的にやり込んでも一気には上げにくいスキルです。</p>
+        <aside class="tip-note">
+          <strong>アルバイトは6キャラとメンバーシップ特典を活用</strong><br>
+          コツ0とコツ1のとおり6キャラで回しましょう。<br>
+          効率を度外視してでも最速を狙うなら6キャラ全員を毎週転生させる手もあります。
+        </aside>
+      </section>
+      <section class="tip" id="tip-9">
+        <h2>コツ 9. 製作系レベル17までの上げ方</h2>
+        <p>効率よく進めようとするとここがいちばん忙しい時期です。<br>
+          そのぶん手を動かしただけ生活力も伸びます。</p>
+        <aside class="tip-note">
+          <strong>料理。料理。料理。</strong><br>
+          まずは物々交換に使う料理を作れるところまで上げましょう。<br>
+          早めにレベルを上げて大成功も出やすくしておきたいところです。
+        </aside>
+        <p>野菜炒めをひたすら作るだけでも料理レベルは上がっていきます。<br>
+          ティルコネイルの任務掲示板なら目玉焼きの任務を6キャラで3回ずつ回すのもおすすめです。<br>
+          砂糖は温存しつつ手持ちの食材で野菜炒め以外の料理を作って経験値を稼ぐのもありです。</p>
+        <aside class="tip-note">
+          上げ方？<br>
+          料理以外？<br>
+          <strong class="tip-free-choice">自　由</strong>
+          <p>いや。撤回します。<br>
+            上位素材はできるだけ温存してください。<br>
+            上位素材を使えば早く上がるので大損というほどでもありません。<br>
+            でもやっぱりもったいないです。<br>
+            できるだけ最下位素材でLv.17まで上げましょう。</p>
+        </aside>
+        <h3><span aria-hidden="true">#</span> 製作系は全部Lv.17へ</h3>
+        <p>採集で手に入る最下位素材でもLv.17までは十分上がります。<br>
+          まずは製作スキルを全部そこまで上げましょう。<br>
+          この段階は加工に時間がかからないので料理を先に上げたらあとは好きな順番で大丈夫です。</p>
+        <h3><span aria-hidden="true">#</span> 料理経験値が足りないときは</h3>
+        <p>少し地味ですがほかの製作スキルを上げる合間にゆで卵を作っておくのもおすすめです。</p>
+        <ol>
+          <li>雑貨店で空き瓶を買う</li>
+          <li>加工や製作の合間に空き瓶に水をくむ</li>
+          <li>日常採集のレベル上げで集めた卵をゆで卵にする</li>
+        </ol>
+        <p>私は序盤の料理レベルをゆで卵と野菜炒めで上げました。</p>
+      </section>
+      <section class="tip" id="tip-10">
+        <h2>コツ 10. 待って、最下位素材はどこで取る？</h2>
+        <h3>1. 丸太</h3>
+        <figure>
+          <img src="./images/logging-rabie-map.png" width="707" height="558" loading="lazy" alt="ラビダンジョン近くの伐採範囲を赤線で囲んだマップ">
+          <figcaption>ラビダンジョン近くの林。ピンを目印に林の中で伐採しましょう。</figcaption>
+        </figure>
+        <p>林のいちばん奥から始めても放置採集中に外へ出ることがあります。<br>
+          赤線の内側だけで伐採を続けられればベストです。</p>
+        <aside class="tip-note">
+          <strong>木の枝でハンディクラフトを上げよう</strong><br>
+          木の枝5本と丸太2本でキャンプファイアキットを1個作れます。<br>
+          キットを分解すると丸太が1本戻ってきます。<br>
+          木の枝は300本くらいを目安に残して余った分はキット作りに使いましょう。
+        </aside>
+        <h3>2. 鉄鉱、鉱石</h3>
+        <p>鉄鉱や鉱石はおすすめ採集地に出てくるオオカミの森（VERY HARD）の鉱脈で掘ると楽です。</p>
+        <figure>
+          <img src="./images/wolf-forest-ore-map.png" width="1919" height="1079" loading="lazy" alt="オオカミの森の鉱脈を示したマップ">
+        </figure>
+        <p>石ころは山ほど出るので私はよく捨てていました。<br>
+          デコに使う分だけ取っておくとハンディクラフトの経験値稼ぎに使えます。</p>
+        <h3>3. 羊毛</h3>
+        <p>羊毛は草原牧場の「羊の放牧地」で。</p>
+        <figure>
+          <img src="./images/sheep-pasture-map.png" width="866" height="393" loading="lazy" alt="草原牧場の羊の放牧地を示したマップ">
+        </figure>
+      </section>
+      <section class="tip" id="tip-11">
+        <h2>コツ 11. 採集だけでだるい。放置採集って何？</h2>
+        <aside class="tip-note">
+          <strong>黄金素材を採集の目標にしよう</strong><br>
+          めったに出ない黄金素材を指定すると目標数に届くまで自動採集が続きます。<br>
+          その間に通常の素材と採集経験値が貯まります。
+        </aside>
+        <figure>
+          <img src="./images/golden-materials.png" width="751" height="593" loading="lazy" alt="黄金の卵や黄金の羊毛などが並ぶバッグ画面">
+        </figure>
+        <h3><span aria-hidden="true">#</span> まずは宝物材料ボックスから</h3>
+        <p>宝物材料ボックスに載っている黄金素材は拾う前でも選べます。<br>
+          「図鑑 → 冒険日誌 → 図鑑報酬」から下のボックスを選んで「アイテム情報」を開きます。<br>
+          欲しい黄金素材が載っていたら「入手方法」からそのまま採集を始めましょう。</p>
+        <ul>
+          <li><strong>Lv.3 ティルコネイル宝物材料ボックス</strong><br>
+            黄金の卵・黄金のクモの糸・黄金の羊毛・黄金の4つ葉のクローバー</li>
+          <li><strong>Lv.11 コレン宝物材料ボックス</strong><br>
+            黄金のコガネムシ・黄金の羊毛・黄金の4つ葉のクローバー・黄金のサケ</li>
+        </ul>
+        <h3><span aria-hidden="true">#</span> ボックスから選べないときは</h3>
+        <p>箱にない素材は最初の1個が出るまで採集を繰り返します。<br>
+          毎回手で採るのはだるいので採集目標を設定してまとめて回しましょう。</p>
+        <p><strong>素材の個数で指定する</strong><br>
+          クラフトで料理や道具などのレシピを開いて製作回数を10回にします。<br>
+          「クエストに追加」を押して必要素材の「入手方法」から採集を始めます。<br>
+          1回あたりの必要数が多いレシピほど採集の目標数を増やせます。</p>
+        <figure>
+          <img src="./images/crafting-ten-gathering-quest.png" width="713" height="784" loading="lazy" alt="製作を10回に設定すると丸太が300個必要になるレシピ画面">
+        </figure>
+        <p><strong>採集した回数で指定する</strong><br>
+          生活スキルで採集対象を選び「○回採集」の目標を使います。<br>
+          手に入った個数ではなく採集した回数で進むので獲得量が増えても予定の回数まで続きます。</p>
+        <figure>
+          <img src="./images/gathering-count-quest.png" width="228" height="124" loading="lazy" alt="採集場所を探索の欄に小麦採集0/10と表示された画面">
+        </figure>
+        <h3><span aria-hidden="true">#</span> 黄金素材が出たら</h3>
+        <ol>
+          <li>集めたい素材が採れる場所の近くへ行く</li>
+          <li>対応する黄金素材を開いて「入手方法」を押す</li>
+          <li>上げたいスキルに合う採集先を選んで自動採集を始める</li>
+        </ol>
+        <h3><span aria-hidden="true">#</span> 採集スキル別の黄金素材</h3>
+        <ul>
+          <li><strong>日常採集</strong><br>
+            黄金の卵（巣）・黄金のクモの糸（クモの巣）・黄金の牛乳（乳牛）・黄金のリンゴ（リンゴの木）・黄金の4つ葉のクローバー（水くみ）</li>
+          <li><strong>伐採</strong>　黄金のコガネムシ</li>
+          <li><strong>採掘</strong>　黄金の破片</li>
+          <li><strong>薬草採集</strong>　黄金の4つ葉のクローバー（薬草）・黄金の苔（キノコ）</li>
+          <li><strong>羊毛刈り</strong>　黄金の羊毛</li>
+          <li><strong>収穫</strong>　黄金の茎</li>
+          <li><strong>鍬さばき</strong>　黄金の破片</li>
+          <li><strong>昆虫採集</strong>　黄金のチョウ・黄金のコガネムシ</li>
+        </ul>
+        <p>同じ黄金素材に複数の採集先が出たら上げたいスキルに合うものを選びましょう。<br>
+          釣りは黄金素材を指定しなくても「のんびり釣り」で続けられます。</p>
+        <h3><span aria-hidden="true">#</span> 放置する前に</h3>
+        <p>バッグを空けて予備の採集道具を用意しましょう。<br>
+          目標数に達するか道具の耐久が切れると採集は止まります。<br>
+          放置する前に少し様子を見ておくと安心です。</p>
+      </section>
+    </details>
+    <details class="guide-part" name="guide-parts">
+      <summary>生活力を伸ばす：中級編 <small>コツ 12〜</small></summary>
+      <section class="tip" id="tip-12">
+        <h2>コツ 12. 製作系Lv.23までに並行して上げる採集スキル</h2>
+        <p>正直ここからが地獄です。<br>
+          Lv.17まではまだ楽でした。</p>
+        <aside class="tip-note">
+          <strong>製作系を上げながらこの4つのカンストを目指そう</strong>
+          <ul>
+            <li>日常採集</li>
+            <li>薬草採集</li>
+            <li>収穫</li>
+            <li>昆虫採集</li>
+          </ul>
+        </aside>
+        <h3><span aria-hidden="true">#</span> 採集と加工を回そう</h3>
+        <p>革+・スチールインゴット・木材+・生地+を加工しながら製作系を上げます。<br>
+          採集担当で素材を集めて加工担当に切り替えて加工を依頼します。<br>
+          加工が終わったら受け取って次の分を仕込みます。<br>
+          採集に戻ってこの流れを繰り返しましょう。</p>
+        <p>Lv.21からLv.23まではこの素材で作り続けると製作の経験値効率が落ちます。<br>
+          ただ採集スキルを上げる時間もいずれ必要になります。<br>
+          加工を待つ間に採集を進めて仕上がった素材で製作経験値も稼ぐ。<br>
+          両方を進めたいならこのあたりがちょうどいい落としどころです。</p>
+        <figure class="material-gallery">
+          <img src="./images/leather-plus.png" width="127" height="183" loading="lazy" alt="革+">
+          <img src="./images/steel-ingot.png" width="138" height="186" loading="lazy" alt="スチールインゴット">
+          <img src="./images/wood-plus.png" width="147" height="186" loading="lazy" alt="木材+">
+          <img src="./images/fabric-plus.png" width="158" height="184" loading="lazy" alt="生地+">
+        </figure>
+        <h3><span aria-hidden="true">#</span> まずは日常採集か収穫</h3>
+        <p>料理用の卵は早めに集めておきましょう。<br>
+          小麦も集めて小麦粉に加工しておくと後が楽です。</p>
+        <div class="tool-gallery">
+          <figure>
+            <figcaption>日常採集：卵と水が入った瓶でゆで卵</figcaption>
+            <img src="./images/boiled-egg.png" width="662" height="469" loading="lazy" alt="ゆで卵の製作画面">
+          </figure>
+          <figure>
+            <figcaption>収穫：小麦を集めて小麦粉に加工</figcaption>
+            <img src="./images/flour.png" width="489" height="443" loading="lazy" alt="小麦粉の加工画面">
+          </figure>
+        </div>
+        <p>私は黄金の卵がすぐ出ましたが黄金の茎は収穫Lv.23まで出ませんでした。<br>
+          その間は必要な分だけ小麦を集めていました。<br>
+          手持ちの卵や小麦と採集レベルを見てどちらを先に上げるか決めましょう。</p>
+        <h3><span aria-hidden="true">#</span> バッグがきつくなったら昆虫採集</h3>
+        <p>卵が余ってきたり小麦粉の加工待ちが増えたりしたら食材集めはいったん休みましょう。<br>
+          昆虫採集に切り替えれば使わない虫はほとんど捨てても困りません。</p>
+        <h3><span aria-hidden="true">#</span> 薬草採集はポーション調合と一緒に</h3>
+        <p>薬草は集めたそばからポーション調合に回せます。<br>
+          欲しい素材を手動で集めるとポーション調合も一緒に上げやすいです。<br>
+          20分おきに工房へ戻るこの時期に薬草採集も進めておきましょう。</p>
+        <p>それぞれの詳しい上げ方は個別に紹介します。</p>
+      </section>
+      <section class="tip" id="tip-13">
+        <h2>コツ 13. 日常採集 / 鍬さばき</h2>
+        <p>入力予定</p>
+      </section>
+      <section class="tip" id="tip-14">
+        <h2>コツ 14. 収穫</h2>
+        <p>入力予定</p>
+      </section>
+      <section class="tip" id="tip-15">
+        <h2>コツ 15. 昆虫採集</h2>
+        <p>入力予定</p>
+      </section>
+      <section class="tip" id="tip-16">
+        <h2>コツ 16. 薬草採集・ポーション調合</h2>
+        <p>入力予定</p>
+      </section>
+      <section class="tip" id="tip-17">
+        <h2>コツ 17. 釣り</h2>
+        <p>入力予定</p>
+      </section>
+      <section class="tip" id="tip-18">
+        <h2>コツ 18. 料理：集めた任務スクロール・魚</h2>
+        <p>入力予定</p>
+      </section>
+    </details>
   </main>
+  <div class="contents-controls">
+    <details class="quick-contents" hidden>
+      <summary class="contents-control">目次を開く</summary>
+      <nav class="quick-contents-list" aria-label="クイック目次"></nav>
+    </details>
+    <a class="contents-control back-to-contents" href="#contents"><span aria-hidden="true">↑</span> 目次へ</a>
+  </div>
 </body>
 </html>
